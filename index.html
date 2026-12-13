@@ -32,7 +32,32 @@ const $=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g
 const round=n=>Math.round(n*100)/100, pct=(n,d)=>d?round(n/d*100):null, rateText=n=>n===null?'—':n+'%', color=n=>n===null?'#a0adb2':n>=80?'#08754d':n>=60?'#c18b27':'#c62828';
 const newId=()=>crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('');
 function postForm(payload){const f=document.createElement('form');f.method='POST';f.action=GAS_URL;f.target='uploadFrame';f.hidden=true;const h=document.createElement('input');h.type='hidden';h.name='payload';h.value=JSON.stringify(payload);f.append(h);document.body.append(f);f.submit();f.remove();}
-function apiGet(action,params={},retries=2){return new Promise((resolve,reject)=>{let attempt=0;function run(){attempt++;const cb='cb_'+Date.now()+'_'+Math.random().toString(36).slice(2),url=new URL(GAS_URL);Object.entries({action,version:QUIZ_VERSION,...params,callback:cb}).forEach(([k,v])=>url.searchParams.set(k,String(v)));const script=document.createElement('script');let finished=false;let timer;function clean(){clearTimeout(timer);script.remove();delete window[cb];}function fail(e){if(finished)return;finished=true;clean();if(attempt<retries)setTimeout(run,700);else reject(e);}window[cb]=d=>{if(finished)return;finished=true;clean();resolve(d);};script.onerror=()=>fail(new Error('Apps Script 連線失敗'));timer=setTimeout(()=>fail(new Error('Apps Script 查詢逾時')),12000);script.src=url.toString();document.head.append(script);}run();});}
+// JSONP 優先，若跨網域 script 載入失敗，改用一般 JSON GET（不傳送 Cookie）。
+function apiGet(action,params={},retries=2){
+ const makeURL=()=>{const u=new URL(GAS_URL);Object.entries({action,version:QUIZ_VERSION,...params}).forEach(([k,v])=>u.searchParams.set(k,String(v)));return u;};
+ function jsonp(){return new Promise((resolve,reject)=>{
+  const cb='cb_'+Date.now()+'_'+Math.random().toString(36).slice(2),url=makeURL();url.searchParams.set('callback',cb);
+  const script=document.createElement('script');let finished=false,timer;
+  function clean(){clearTimeout(timer);script.remove();delete window[cb];}
+  function fail(msg){if(finished)return;finished=true;clean();reject(new Error(msg));}
+  window[cb]=d=>{if(finished)return;finished=true;clean();resolve(d);};
+  script.referrerPolicy='no-referrer';
+  script.onerror=()=>fail('JSONP 指令碼載入失敗');
+  script.onload=()=>{if(!finished)fail('JSONP 未執行回呼');};
+  timer=setTimeout(()=>fail('JSONP 查詢逾時'),10000);
+  script.src=url.toString();document.head.append(script);
+ });}
+ async function jsonFetch(){const ctl=new AbortController();const timer=setTimeout(()=>ctl.abort(),8000);
+  try{const r=await fetch(makeURL().toString(),{method:'GET',mode:'cors',credentials:'omit',redirect:'follow',cache:'no-store',referrerPolicy:'no-referrer',signal:ctl.signal});
+   if(!r.ok)throw new Error('HTTP '+r.status);const data=await r.json();if(!data||typeof data!=='object'||typeof data.ok!=='boolean')throw new Error('回傳格式不符');return data;
+  }finally{clearTimeout(timer);}
+ }
+ return (async()=>{let last;for(let i=0;i<Math.max(1,retries);i++){
+  try{return await jsonp();}catch(e){last=e;console.warn('GAS '+action+'：'+e.message);}
+  try{return await jsonFetch();}catch(e){last=new Error(action+'：'+last.message+'；JSON 備援失敗（'+e.message+'）');console.warn(last.message);}
+  if(i+1<retries)await sleep(700);
+ }throw last;})();
+}
 function downloadCSV(rows,filename){const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/^[\s]*[=+@\-]/,m=>"'"+m).replace(/"/g,'""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function scoreOne(q,a){if(!Array.isArray(a)||!a.length)return 0;const n=LETTERS.filter(l=>a.includes(l)!==q.answer.includes(l)).length;return n===0?MAX:q.type==='single'?0:n===1?MAX*.6:n===2?MAX*.2:0;}
 function validAnswer(q,a){return Array.isArray(a)&&a.every(l=>LETTERS.includes(l))&&new Set(a).size===a.length&&(q.type!=='single'||a.length<=1);}

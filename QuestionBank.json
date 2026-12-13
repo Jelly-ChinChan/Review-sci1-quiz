@@ -1,5 +1,6 @@
+
 {
-  "version": "gsat-natural-113-v1",
+  "version": "gsat-natural-113-basic-v1",
   "questions": [
     {
       "id": 1,
@@ -7,28 +8,28 @@
       "subject": "生物",
       "skill": "細胞與代謝",
       "title": "光合作用與溫度",
-      "stem": "學者對甲乙兩葉菜類作物（栽種後約2-3個月可採收）進行在不同溫度下光合作用效率的研究，所得結果如圖2。圖3是某地的全年氣溫變化圖。根據這些資訊，僅考慮溫度與光合作用的關係，下列哪些推論正確？（應選2項）",
+      "type": "multiple",
+      "stem": "根據表中的光合作用效率，下列哪些敘述正確？（應選2項）",
       "options": [
-        "甲較乙適合於山地全年栽種",
-        "若將乙種植於平地，則夏季較冬季所需栽種到收成時間應較短",
-        "相較於山地，平地更適合栽種甲",
-        "於平地，乙在冬天會比夏天消耗較多二氧化碳",
-        "於平地，甲在冬天會比夏天消耗較多二氧化碳"
+        "甲在15°C的效率最高",
+        "乙在35°C的效率最高",
+        "甲在25°C的效率高於15°C",
+        "乙在15°C的效率高於35°C",
+        "溫度越高，兩種作物的光合作用效率一定越高"
       ],
       "answer": "CD",
-      "type": "multiple",
+      "explain": "甲在25°C的效率為80%，高於15°C的50%；乙在15°C為90%，高於35°C的30%。光合作用效率不一定隨溫度持續增加。",
       "diag": [
-        "山地較冷，乙在較低溫下的光合效率較高。",
-        "乙在平地夏季高溫下效率降低，不能推論收成較快。",
-        "甲最適溫度較高，平地溫度較接近其最適範圍。",
-        "乙在平地冬季的光合作用效率較高，消耗較多CO₂。",
-        "甲在平地夏季的效率高於冬季。"
+        "可能未比較甲的各溫度數值；最高值在25°C。",
+        "可能將低效率當成高效率；乙在35°C的數值最低。",
+        "建議練習直接比較同一作物不同溫度的效率。",
+        "建議確認乙在低溫與高溫下的效率差異。",
+        "可能將溫度與光合作用視為恆定正相關；須考慮最適溫度。"
       ],
-      "explain": "將圖3的季節溫度代入圖2比較兩作物效率；甲較適合較高溫，乙在平地冬季較夏季效率高。",
-      "context": "",
-      "figure": "<div class=\"figpair\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 245\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M53 42V192H238\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M53.0 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"53.0\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">5</text><path d=\"M83.83333333333333 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"83.83333333333333\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">10</text><path d=\"M114.66666666666666 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"114.66666666666666\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">15</text><path d=\"M145.5 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"145.5\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">20</text><path d=\"M176.33333333333331 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"176.33333333333331\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">25</text><path d=\"M207.16666666666669 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"207.16666666666669\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">30</text><path d=\"M238.0 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"238.0\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">35</text><path d=\"M48 175.33333333333334h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"179.33333333333334\" text-anchor=\"end\" font-size=\"12\">0.2</text><path d=\"M48 142.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"146.0\" text-anchor=\"end\" font-size=\"12\">0.4</text><path d=\"M48 108.66666666666666h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"112.66666666666666\" text-anchor=\"end\" font-size=\"12\">0.6</text><path d=\"M48 75.33333333333333h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"79.33333333333333\" text-anchor=\"end\" font-size=\"12\">0.8</text><path d=\"M48 42.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"46.0\" text-anchor=\"end\" font-size=\"12\">1</text><text x=\"145.5\" y=\"228\" text-anchor=\"middle\" font-size=\"12\">氣溫（℃）</text><text x=\"14\" y=\"117.0\" transform=\"rotate(-90 14 117.0)\" text-anchor=\"middle\">光合作用效率</text><path d=\"M71.5 155 C102 106 143 72 176 72 C195 72 217 86 232 102\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" stroke-dasharray=\"11 6\"/><path d=\"M71.5 114 C92 78 115 62 133 62 C160 62 188 98 207 125\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"242\" y=\"103\" text-anchor=\"middle\" font-size=\"12\">甲</text><text x=\"218\" y=\"135\" text-anchor=\"middle\" font-size=\"12\">乙</text><text x=\"145\" y=\"240\" text-anchor=\"middle\" font-size=\"12\">圖 2</text></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 345 245\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M53 42V192H323\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M64.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"64.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">1</text><path d=\"M86.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"86.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">2</text><path d=\"M109.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"109.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">3</text><path d=\"M131.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"131.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">4</text><path d=\"M154.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"154.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">5</text><path d=\"M176.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"176.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">6</text><path d=\"M199.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"199.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">7</text><path d=\"M221.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"221.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">8</text><path d=\"M244.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"244.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">9</text><path d=\"M266.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"266.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">10</text><path d=\"M289.25 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"289.25\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">11</text><path d=\"M311.75 192v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"311.75\" y=\"209\" text-anchor=\"middle\" font-size=\"12\">12</text><path d=\"M48 192.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"196.0\" text-anchor=\"end\" font-size=\"12\">0</text><path d=\"M48 170.57142857142858h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"174.57142857142858\" text-anchor=\"end\" font-size=\"12\">5</text><path d=\"M48 149.14285714285714h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"153.14285714285714\" text-anchor=\"end\" font-size=\"12\">10</text><path d=\"M48 127.71428571428572h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"131.71428571428572\" text-anchor=\"end\" font-size=\"12\">15</text><path d=\"M48 106.28571428571429h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"110.28571428571429\" text-anchor=\"end\" font-size=\"12\">20</text><path d=\"M48 84.85714285714286h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"88.85714285714286\" text-anchor=\"end\" font-size=\"12\">25</text><path d=\"M48 63.428571428571445h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"67.42857142857144\" text-anchor=\"end\" font-size=\"12\">30</text><path d=\"M48 42.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"44\" y=\"46.0\" text-anchor=\"end\" font-size=\"12\">35</text><text x=\"188.0\" y=\"228\" text-anchor=\"middle\" font-size=\"12\">月份</text><text x=\"14\" y=\"117.0\" transform=\"rotate(-90 14 117.0)\" text-anchor=\"middle\">氣溫（℃）</text><path d=\"M64 123 C90 118 120 111 132 101 S192 67 222 67 S282 84 311 117\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M64 142 C92 137 121 130 135 119 S191 88 222 88 S284 104 311 137\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"211\" y=\"60\" text-anchor=\"middle\" font-size=\"12\">平地</text><text x=\"212\" y=\"108\" text-anchor=\"middle\" font-size=\"12\">山地</text><text x=\"188\" y=\"240\" text-anchor=\"middle\" font-size=\"12\">圖 3</text></svg></div>",
+      "context": "某實驗比較兩種作物在三種溫度下的相對光合作用效率。以下為改編示意數據，並非原卷實測值。",
+      "figure": "<div class=\"tablewrap\"><table><thead><tr><th>溫度（°C）</th><th>15</th><th>25</th><th>35</th></tr></thead><tbody><tr><td>甲（%）</td><td>50</td><td>80</td><td>60</td></tr><tr><td>乙（%）</td><td>90</td><td>75</td><td>30</td></tr></tbody></table></div>",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 2,
@@ -36,28 +37,28 @@
       "subject": "生物",
       "skill": "細胞與代謝",
       "title": "細胞學說",
-      "stem": "依據細胞學說的主要內容及其推論，下列哪些正確？（應選3項）",
+      "type": "multiple",
+      "stem": "下列關於細胞學說與生物生長的敘述，哪些正確？（應選3項）",
       "options": [
-        "病毒細胞是病毒體的構造與功能最基本單位",
-        "尺度微小的細菌，其生物體仍由細胞構成",
-        "紅血球細胞由血液中既存的紅血球分裂而來",
-        "植物體的成長是綜合其細胞的數量增多和尺寸增大的結果",
-        "動物體的行為表現複雜，但其功能可由多重細胞協調達成"
+        "病毒由許多細胞構成",
+        "細菌具有細胞構造",
+        "成熟的人體紅血球能自行分裂產生新紅血球",
+        "植物生長可包含細胞數量增加與體積增大",
+        "動物體的生理功能可由多種細胞分工完成"
       ],
       "answer": "BDE",
-      "type": "multiple",
+      "explain": "細菌是單細胞生物；病毒沒有細胞構造；成熟人體紅血球由造血細胞分化形成，不能自行分裂。植物生長包含細胞數量與體積的增加；動物細胞可分工合作。",
       "diag": [
-        "病毒沒有細胞構造，不能稱為病毒細胞。",
-        "細菌為原核生物，仍具細胞構造。",
-        "成熟人體紅血球不能分裂，由造血細胞分化形成。",
-        "生長包含細胞分裂與細胞體積增加。",
-        "多細胞生物由細胞分工協調完成生理功能。"
+        "可能混淆病毒與細胞型生物；病毒無細胞構造。",
+        "建議確認原核生物也具有細胞構造。",
+        "可能誤認所有成熟細胞均可分裂；成熟人體紅血球不能分裂。",
+        "建議複習細胞分裂與細胞體積增大對生長的貢獻。",
+        "建議複習多細胞生物的細胞分工與協調。"
       ],
-      "explain": "細胞學說適用於細胞型生物；病毒非細胞型。成熟紅血球由造血細胞分化，植物成長包括細胞數量與大小的增加。",
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 3,
@@ -65,28 +66,28 @@
       "subject": "生物",
       "skill": "分子遺傳",
       "title": "DNA鹼基計算",
-      "stem": "已知一段雙股去氧核糖核酸，其中一股的含氮鹼基序列為 ATTGCCTTA，A為腺嘌呤、T為胸腺嘧啶、C為胞嘧啶、G為鳥糞嘌呤，下列有關此段雙股去氧核糖核酸的敘述，何者正確？",
-      "options": [
-        "腺嘌呤個數與胞嘧啶相同",
-        "腺嘌呤個數為胸腺嘧啶的兩倍",
-        "嘧啶總個數多於嘌呤總個數",
-        "嘌呤總個數多於嘧啶總個數",
-        "鳥糞嘌呤與胞嘧啶個數相加等於腺嘌呤個數"
-      ],
-      "answer": "E",
       "type": "single",
-      "diag": [
-        "雙股A為6、C為3，兩者不同。",
-        "雙股DNA的A與T數量必相等。",
-        "每對鹼基包含一個嘌呤和一個嘧啶。",
-        "每對鹼基包含一個嘌呤和一個嘧啶。",
-        "A=T=6、G=C=3，G+C=A。"
+      "stem": "某段雙股DNA共有20個含氮鹼基，其中A有6個。請問G有幾個？",
+      "options": [
+        "2個",
+        "4個",
+        "6個",
+        "8個",
+        "14個"
       ],
-      "explain": "互補股為TAACGGAAT；雙股A=T=6，G=C=3，嘌呤與嘧啶各9個。",
+      "answer": "B",
+      "explain": "雙股DNA中A=T、G=C，所以T有6個，G+C=20−6−6=8個，G有4個。",
+      "diag": [
+        "可能將剩餘8個鹼基多除一次2；只須除以2一次。",
+        "建議確認雙股DNA的A=T、G=C及總數關係。",
+        "可能誤認A與G的數量必須相同；兩者沒有此限制。",
+        "可能將G+C的總數當成G的個數。",
+        "可能只扣除A，尚未計入T與C的個數。"
+      ],
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 4,
@@ -94,28 +95,28 @@
       "subject": "生物",
       "skill": "演化與天擇",
       "title": "突變與環境適應",
-      "stem": "一種微球菌 Paenarthrobacter ureafaciens K172（簡稱K172）在1975年被發現存活於尼龍工廠的汙水池中。此菌具有特別的 nylonase 酵素，能消化人造的尼龍分子，因此被稱為吃尼龍菌。然而，尼龍之發明及使用始於1935年，此之前 P. ureafaciens 從未接觸過尼龍。由演化的觀點視之，可用下列哪些論點解釋此菌能夠存活在尼龍工廠的汙水池中？（應選2項）",
+      "type": "multiple",
+      "stem": "從演化觀點解釋能分解尼龍的細菌出現並在含尼龍環境中繁殖，下列哪些合理？（應選2項）",
       "options": [
-        "K172是基因改造生物",
-        "P. ureafaciens DNA的鹼基序列發生改變",
-        "K172遵循細胞來自細胞的細胞學說",
-        "K172遵循孟德爾遺傳法則而來",
-        "達爾文提出的天擇所造成的生物適應現象"
+        "細菌一定經過人類基因改造",
+        "DNA鹼基序列的變異可能產生新性狀",
+        "所有細菌接觸尼龍後都會立即具有分解能力",
+        "細菌為了生存可以主動指定所需突變",
+        "能利用尼龍的細菌可能較容易存活並繁殖"
       ],
       "answer": "BE",
-      "type": "multiple",
+      "explain": "DNA變異可造成性狀差異；環境中的天擇可能使有利性狀在族群中增加。突變不因生物需要而定向發生，也不必然是人為改造。",
       "diag": [
-        "自然演化不等於人為基因改造。",
-        "DNA序列變異可提供演化的遺傳基礎。",
-        "細胞學說不解釋尼龍環境的適應性。",
-        "孟德爾法則非此細菌適應新環境的主要解釋。",
-        "環境選擇有利變異，適應性個體得以存活繁殖。"
+        "可能將自然突變與基因工程混淆。",
+        "建議複習遺傳變異如何提供演化的材料。",
+        "可能誤認環境能使所有個體立即產生相同性狀。",
+        "可能將突變理解成有目的的變化；突變並非依需求定向發生。",
+        "建議確認天擇透過存活與繁殖差異改變族群。"
       ],
-      "explain": "變異與天擇可解釋族群對新環境的適應，不表示細菌因需要而定向突變。",
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 5,
@@ -123,28 +124,28 @@
       "subject": "化學",
       "skill": "原子結構與化學鍵",
       "title": "週期性與路易斯結構",
-      "stem": "在週期表之第二週期中，具有4個和6個價電子的元素分別以X和Y表示。下列哪些正確？（應選3項）",
+      "type": "multiple",
+      "stem": "已知碳C的原子序為6，氧O的原子序為8。下列哪些敘述正確？（應選3項）",
       "options": [
-        "Y之價殼層電子數大於X，故Y之原子半徑大於X",
-        "¹²X和¹⁶Y之中子數和質子數的比值均為1",
-        "XY₂和XY互為同分異構物",
-        "由路易斯結構可知XY₂的孤對電子數是XY的2倍",
-        "XY₂的水溶液呈弱酸性"
+        "氧的原子半徑比碳大",
+        "¹²C有6個中子，¹⁶O有8個中子",
+        "CO與CO₂具有相同分子式",
+        "CO有2對孤對電子，CO₂有4對孤對電子",
+        "CO₂溶於純水後可使水溶液呈弱酸性"
       ],
       "answer": "BDE",
-      "type": "multiple",
+      "explain": "C與O位於同一週期，原子半徑通常向右減小。中子數=質量數−原子序。CO有2對孤對電子，CO₂有4對；CO₂溶於純水形成碳酸系統。",
       "diag": [
-        "同週期有效核電荷增大，O原子半徑小於C。",
-        "¹²C有6質子6中子，¹⁶O有8質子8中子。",
-        "CO和CO₂分子式不同，不是同分異構物。",
-        "CO有2對孤電子對，CO₂有4對。",
-        "CO₂溶於水形成碳酸系統，呈弱酸性。"
+        "可能混淆同週期原子半徑趨勢；O通常比C小。",
+        "建議練習由質量數及原子序求中子數。",
+        "可能混淆化學式與元素種類；CO和CO₂氧原子數不同。",
+        "建議畫出CO與CO₂路易斯結構並計數孤對電子。",
+        "建議複習CO₂溶於水後的碳酸與酸鹼性。"
       ],
-      "explain": "X=C、Y=O；同週期原子半徑向右減小。CO與CO₂的路易斯結構分別為三鍵與兩個雙鍵，孤對電子為2對及4對。",
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 6,
@@ -152,26 +153,26 @@
       "subject": "化學",
       "skill": "氧化還原與計量",
       "title": "氧化劑判斷",
-      "stem": "欲測量含硫物質的總濃度時，可選用以下哪種試劑，將水溶液內的硫化物都氧化成SO₄²⁻？",
+      "type": "single",
+      "stem": "要將溶液中的硫化物氧化為硫酸根（SO₄²⁻），下列哪一種物質適合作為氧化劑？",
       "options": [
-        "NH₃(aq)",
-        "H₂O₂(aq)",
-        "Zn(s)",
-        "HCl(aq)",
-        "KCl(aq)"
+        "氯化鉀（KCl）",
+        "過氧化氫（H₂O₂）",
+        "鋅（Zn）",
+        "氨水（NH₃）",
+        "氯化鈉（NaCl）"
       ],
       "answer": "B",
-      "type": "single",
+      "explain": "硫化物中的硫被氧化，須有能接受電子的氧化劑。過氧化氫可在適當條件下進行此氧化反應。",
       "diag": [
-        "NH₃通常為弱鹼，非此氧化步驟適用的氧化劑。",
-        "H₂O₂可接受電子並氧化低氧化態硫。",
-        "Zn易失電子，是還原劑。",
-        "HCl提供酸性，通常不能將硫化物氧化為硫酸根。",
-        "KCl為鹽類，非此步驟氧化劑。"
+        "可能將一般鹽類誤認為氧化劑；KCl不適用於此反應。",
+        "建議確認H₂O₂可作氧化劑，使低氧化態硫轉為硫酸根。",
+        "可能混淆氧化劑與還原劑；Zn通常失電子。",
+        "可能將鹼性與氧化性混淆；氨水不是此步驟的適當氧化劑。",
+        "可能將一般電解質誤認為氧化劑；NaCl不適用於此反應。"
       ],
-      "explain": "硫由較低氧化數變為+6須有氧化劑，H₂O₂符合。",
-      "context": "黃鐵礦（FeS₂）是地表上主要礦物之一，通常與他種岩石的硫化物或氧化物伴生。地質學家為了解黃鐵礦成分，進行以下的實驗。其實驗步驟如下：\n步驟1：將黃鐵礦實驗樣品磨成粉末，於3個錐形瓶（標號1～3）中分別放置0.35克樣品，並加入50 mL的酸性溶液。\n步驟2：將3個錐形瓶置放在室溫，但不同氧氣分壓下。\n步驟3：經過一天後，取出20 mL上層澄清液，測量溶液中含鐵總濃度（[Feₜₒₜₐₗ]，包含Fe(Ⅱ)與Fe(Ⅲ)）、SO₄²⁻濃度（[SO₄²⁻]）及含硫總濃度（[Sₜₒₜₐₗ]，包含[SO₄²⁻]與其它含硫物質濃度）。\n上述含硫總濃度是先用化學方法，將溶液中所有硫化物氧化成SO₄²⁻後，再加以測量，實驗結果列於表1。",
-      "figure": "<div class=\"tablewrap\"><p class=\"caption\">表 1 黃鐵礦樣品在不同氧氣分壓下溶解後成分分析</p><table><thead><tr><th>樣品</th><th>氧氣的分壓（atm）</th><th>[Feₜₒₜₐₗ]（mM）</th><th>[SO₄²⁻]/[Feₜₒₜₐₗ]</th><th>[Sₜₒₜₐₗ]/[Feₜₒₜₐₗ]</th></tr></thead><tbody><tr><td>1</td><td>0.21</td><td>2.4 × 10⁻²</td><td>1.46</td><td>1.74</td></tr><tr><td>2</td><td>3.0 × 10⁻³</td><td>1.4 × 10⁻³</td><td>1.39</td><td>1.72</td></tr><tr><td>3</td><td>3.3 × 10⁻⁵</td><td>3.8 × 10⁻⁴</td><td>1.24</td><td>1.70</td></tr></tbody></table></div>",
+      "context": "",
+      "figure": "",
       "prefig": "",
       "difficulty": "易"
     },
@@ -181,28 +182,28 @@
       "subject": "化學",
       "skill": "氧化還原與計量",
       "title": "黃鐵礦實驗推論",
-      "stem": "下列實驗觀察哪些為合理敘述？（應選3項）",
+      "type": "multiple",
+      "stem": "根據黃鐵礦FeS₂的化學式及表格，下列哪些推論正確？（應選3項）",
       "options": [
-        "理論上純度100%的黃鐵礦樣品，其[Sₜₒₜₐₗ]/[Feₜₒₜₐₗ]值應該為2",
-        "黃鐵礦在酸性溶液中，會隨氧氣分壓增高而減少其溶解的量",
-        "此實驗黃鐵礦樣品中可能含有氧化鐵，所以量測[Sₜₒₜₐₗ]/[Feₜₒₜₐₗ]的值小於2",
-        "在純氮氣下操作此實驗，[SO₄²⁻]/[Feₜₒₜₐₗ]的值會大於1.46",
-        "表1中，[SO₄²⁻]/[Feₜₒₜₐₗ]值比[Sₜₒₜₐₗ]/[Feₜₒₜₐₗ]值小，表示在氧氣分壓為0.21 atm，經過一天仍無法將硫化物都氧化成SO₄²⁻"
+        "純FeS₂中硫原子數與鐵原子數之比為2：1",
+        "高氧氣分壓下測得的總鐵濃度較低",
+        "樣品若混有不含硫的氧化鐵，可能使總硫/總鐵比低於2",
+        "高氧氣分壓下所有含硫物質必定已轉成硫酸根",
+        "樣品1中仍有硫酸根以外的含硫物質"
       ],
       "answer": "ACE",
-      "type": "multiple",
+      "explain": "FeS₂的S：Fe=2：1。表中樣品1的總鐵濃度較高，且硫酸根/總鐵=1.46，小於總硫/總鐵=1.74，故仍存在其他含硫物質。混有氧化鐵可能降低總硫/總鐵比，但不是唯一解釋。",
       "diag": [
-        "FeS₂中硫與鐵的化學計量比為2:1。",
-        "表1的鐵濃度隨氧氣分壓升高而上升，非下降。",
-        "若混有不含硫的氧化鐵，總硫/總鐵可能下降。",
-        "降低氧氣分壓的資料顯示硫酸根/鐵比降低，不能推論純氮下反而升高。",
-        "1.46小於1.74，表示仍有非硫酸根含硫物質。"
+        "建議由化學式下標讀出原子數比例。",
+        "可能忽略科學記號的指數；2.4×10⁻²大於3.8×10⁻⁴。",
+        "建議確認加入不含硫的鐵來源會使硫/鐵比例降低。",
+        "可能把氧化反應發生誤認為完全氧化；兩種硫/鐵比值不同。",
+        "建議區分總元素濃度與特定化學物種濃度。"
       ],
-      "explain": "依FeS₂化學計量、表1鐵濃度及兩種硫/鐵比值判斷；C只是可能解釋，不等同確證氧化鐵存在。",
-      "context": "黃鐵礦（FeS₂）是地表上主要礦物之一，通常與他種岩石的硫化物或氧化物伴生。地質學家為了解黃鐵礦成分，進行以下的實驗。其實驗步驟如下：\n步驟1：將黃鐵礦實驗樣品磨成粉末，於3個錐形瓶（標號1～3）中分別放置0.35克樣品，並加入50 mL的酸性溶液。\n步驟2：將3個錐形瓶置放在室溫，但不同氧氣分壓下。\n步驟3：經過一天後，取出20 mL上層澄清液，測量溶液中含鐵總濃度（[Feₜₒₜₐₗ]，包含Fe(Ⅱ)與Fe(Ⅲ)）、SO₄²⁻濃度（[SO₄²⁻]）及含硫總濃度（[Sₜₒₜₐₗ]，包含[SO₄²⁻]與其它含硫物質濃度）。\n上述含硫總濃度是先用化學方法，將溶液中所有硫化物氧化成SO₄²⁻後，再加以測量，實驗結果列於表1。",
-      "figure": "<div class=\"tablewrap\"><p class=\"caption\">表 1 黃鐵礦樣品在不同氧氣分壓下溶解後成分分析</p><table><thead><tr><th>樣品</th><th>氧氣的分壓（atm）</th><th>[Feₜₒₜₐₗ]（mM）</th><th>[SO₄²⁻]/[Feₜₒₜₐₗ]</th><th>[Sₜₒₜₐₗ]/[Feₜₒₜₐₗ]</th></tr></thead><tbody><tr><td>1</td><td>0.21</td><td>2.4 × 10⁻²</td><td>1.46</td><td>1.74</td></tr><tr><td>2</td><td>3.0 × 10⁻³</td><td>1.4 × 10⁻³</td><td>1.39</td><td>1.72</td></tr><tr><td>3</td><td>3.3 × 10⁻⁵</td><td>3.8 × 10⁻⁴</td><td>1.24</td><td>1.70</td></tr></tbody></table></div>",
+      "context": "研究者將相同質量的黃鐵礦樣品放入酸性溶液，在不同氧氣分壓下反應一天。總硫包含硫酸根及其他含硫物質。以下保留原卷表格的樣品1及3。",
+      "figure": "<div class=\"tablewrap\"><table><thead><tr><th>樣品</th><th>氧氣分壓（atm）</th><th>總鐵（mM）</th><th>硫酸根/總鐵</th><th>總硫/總鐵</th></tr></thead><tbody><tr><td>1</td><td>0.21</td><td>2.4×10⁻²</td><td>1.46</td><td>1.74</td></tr><tr><td>3</td><td>3.3×10⁻⁵</td><td>3.8×10⁻⁴</td><td>1.24</td><td>1.70</td></tr></tbody></table></div>",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 8,
@@ -210,28 +211,28 @@
       "subject": "物理",
       "skill": "力學與能量",
       "title": "核能發電",
-      "stem": "臺灣目前的核能電廠利用核燃料以發電，全部過程中主要牽涉到以下哪些形式的能量轉換與反應？（應選3項）",
+      "type": "multiple",
+      "stem": "傳統核能電廠利用核燃料加熱水，蒸氣帶動渦輪機，再由發電機發電。過程中包含哪些反應或能量轉換？（應選3項）",
       "options": [
         "質能轉換",
-        "聲能轉電能",
-        "熱能轉動能",
+        "主要由聲能轉為電能",
+        "熱能轉為渦輪機的動能",
         "核融合",
         "核分裂"
       ],
       "answer": "ACE",
-      "type": "multiple",
+      "explain": "傳統核電廠以核分裂釋出能量，產生熱能，蒸氣帶動渦輪機，再將機械能轉為電能。",
       "diag": [
-        "核反應涉及質量虧損與能量釋放。",
-        "主要發電機制不是聲能轉電能。",
-        "蒸氣帶動渦輪機，熱能轉為機械能。",
-        "核融合為輕核結合，非題述核電廠反應。",
-        "核燃料以核分裂釋放能量。"
+        "建議複習核反應中質量虧損與能量釋放的關係。",
+        "可能混淆發電機的能量來源；主要由機械能轉為電能。",
+        "建議確認蒸氣推動渦輪機是熱能轉為機械能的過程。",
+        "可能混淆核分裂與核融合；傳統核電廠使用核分裂。",
+        "建議確認核燃料發電的基本核反應。"
       ],
-      "explain": "依113年原題的核能電廠情境：核分裂釋放熱能，蒸氣帶動渦輪機，再由發電機發電。",
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 9,
@@ -239,28 +240,28 @@
       "subject": "物理",
       "skill": "近代物理與圖表",
       "title": "射束吸收劑量",
-      "stem": "若有癌細胞存在於表皮下某處，則依據上面所提供的資訊，下列敘述哪些可以達到「儘量殺除癌細胞、保留正常細胞」的最佳效果？（應選2項）",
+      "type": "multiple",
+      "stem": "依表格的吸收劑量分布，下列哪些判讀正確？（應選2項）",
       "options": [
-        "癌細胞在表皮下10公分處，應使用電子束",
-        "癌細胞在表皮下10至11公分處，應使用質子束",
-        "癌細胞在表皮下0至2公分處，應使用4 MeV之X光束",
-        "癌細胞在表皮下2至10公分處，應使用20 MeV之X光束",
-        "癌細胞在表皮下3至8公分處，可以結合電子束及質子束一起使用"
+        "電子束最適合到達10～11公分深處",
+        "質子束的吸收高峰出現在較深處",
+        "電子束可深入所有深度",
+        "20 MeV X光在2～10公分仍有吸收",
+        "四種射束的吸收分布完全相同"
       ],
       "answer": "BD",
-      "type": "multiple",
+      "explain": "電子束的吸收集中於淺層；質子束在約10～11公分有明顯峰值；20 MeV X光在較深範圍仍有吸收。此題只考圖表概念，非臨床治療建議。",
       "diag": [
-        "電子束約2 cm即停止，無法達10 cm。",
-        "質子束在約11 cm附近有高吸收峰。",
-        "淺層電子束較能限制深部吸收，非4 MeV X光束最佳。",
-        "20 MeV X光在2–10 cm維持較高吸收。",
-        "電子束無法到達3–8 cm，質子束主要峰值也較深。"
+        "可能混淆電子束與質子束的穿透深度。",
+        "建議確認質子束在特定深度可出現吸收高峰。",
+        "可能忽略電子束在組織內的有限射程。",
+        "建議確認不同射束在深度上的吸收分布。",
+        "可能將不同射束的吸收曲線視為相同。"
       ],
-      "explain": "按題圖比較目標深度的吸收劑量及對其他深度正常組織的影響，答案BD；此為考題圖表推論，不作臨床治療建議。",
-      "context": "高能的粒子束或X光束可用於治療惡性腫瘤（癌症）。每單位質量的人體組織所吸收的射束能量稱為吸收劑量。射束通常對準腫瘤照射，癌細胞與正常細胞吸收射束的能量後，DNA會遭到破壞，而癌細胞死亡的機率較正常細胞為高。\n圖8顯示的是電子、質子、和兩個能量不同的X光等四種射束之吸收劑量隨進入表皮深度的變化。圖中各射束名稱下，註明該射束中單一粒子或光子入射人體時的能量，其中1.0 MeV約為1.6×10⁻¹³ J。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 385\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M61 35V320H381\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M61.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"61.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">0</text><path d=\"M82.33333333333333 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"82.33333333333333\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">1</text><path d=\"M103.66666666666666 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"103.66666666666666\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">2</text><path d=\"M125.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"125.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">3</text><path d=\"M146.33333333333331 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"146.33333333333331\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">4</text><path d=\"M167.66666666666666 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"167.66666666666666\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">5</text><path d=\"M189.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"189.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">6</text><path d=\"M210.33333333333334 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"210.33333333333334\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">7</text><path d=\"M231.66666666666666 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"231.66666666666666\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">8</text><path d=\"M253.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"253.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">9</text><path d=\"M274.3333333333333 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"274.3333333333333\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">10</text><path d=\"M295.66666666666663 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"295.66666666666663\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">11</text><path d=\"M317.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"317.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">12</text><path d=\"M338.33333333333337 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"338.33333333333337\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">13</text><path d=\"M359.6666666666667 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"359.6666666666667\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">14</text><path d=\"M381.0 320v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"381.0\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">15</text><text x=\"221.0\" y=\"356\" text-anchor=\"middle\" font-size=\"12\">進入表皮深度（公分）</text><text x=\"22\" y=\"177.5\" transform=\"rotate(-90 22 177.5)\" text-anchor=\"middle\">細胞組織吸收劑量</text><path d=\"M61 67 C80 28 92 56 110 98 S172 186 230 203 S330 230 381 238\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M61 196 C81 60 94 37 112 44 S191 100 240 120 S330 159 381 176\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" stroke-dasharray=\"9 4 2 4\"/><path d=\"M61 44 C83 38 90 54 94 105 S98 220 101 320\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" stroke-dasharray=\"2 3\"/><path d=\"M61 222 C140 212 200 207 245 185 S286 111 295 66 S304 160 311 248 S324 303 335 320\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><text x=\"190\" y=\"34\" text-anchor=\"middle\" font-size=\"12\">X 光束（20 MeV）</text><text x=\"181\" y=\"123\" text-anchor=\"middle\" font-size=\"12\">X 光束（4.0 MeV）</text><text x=\"130\" y=\"282\" text-anchor=\"middle\" font-size=\"12\">電子束（4.0 MeV）</text><text x=\"337\" y=\"268\" text-anchor=\"middle\" font-size=\"12\">質子束</text><text x=\"337\" y=\"283\" text-anchor=\"middle\" font-size=\"12\">（150 MeV）</text><text x=\"220\" y=\"378\" text-anchor=\"middle\" font-size=\"12\">圖 8</text></svg>",
+      "context": "原題比較四種射束在組織中的吸收劑量，以下將曲線特徵整理為定性表格（非實測數值）。",
+      "figure": "<div class=\"tablewrap\"><table><thead><tr><th>射束</th><th>吸收分布特徵</th></tr></thead><tbody><tr><td>電子束（4 MeV）</td><td>集中於約0～2 cm</td></tr><tr><td>X光（4 MeV）</td><td>淺層較高，隨深度逐漸降低</td></tr><tr><td>X光（20 MeV）</td><td>2～10 cm仍有吸收</td></tr><tr><td>質子束（150 MeV）</td><td>約10～11 cm附近有明顯高峰</td></tr></tbody></table></div>",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 10,
@@ -268,28 +269,28 @@
       "subject": "物理",
       "skill": "力學與能量",
       "title": "牛頓第二運動定律",
-      "stem": "質量為50 kg的駕駛人在國道開車，以108 km/h（即30 m/s）的速度向東前進。假設該車在發生正面撞擊的瞬間，安全帶與車體支撐立即開始施予駕駛人一個固定的水平力，而方向盤的轉軸也立即收縮，致使方向盤向前水平移動，安全氣囊也開始充氣。若駕駛人接觸到氣囊時，其速度為54 km/h向東，而安全氣囊充氣恰達飽和壓力的一半，則駕駛人受到的水平定力約為多少？",
-      "options": [
-        "150000 N",
-        "25000 N",
-        "8880 N",
-        "1000 N",
-        "250 N"
-      ],
-      "answer": "B",
       "type": "single",
-      "diag": [
-        "需使用速度變化量15 m/s及約30 ms，非任意放大加速度。",
-        "50×(30−15)/0.030＝25000 N。",
-        "由圖讀半飽和壓力時間約30 ms，並檢查速度單位。",
-        "注意54 km/h=15 m/s，且毫秒須換算為秒。",
-        "不可將30 ms直接當成秒或忽略速度變化。"
+      "stem": "質量50 kg的駕駛人在碰撞後，速度在0.10秒內由20 m/s減為10 m/s。若減速期間的水平合力固定，合力大小為何？",
+      "options": [
+        "50 N",
+        "100 N",
+        "500 N",
+        "5000 N",
+        "10000 N"
       ],
-      "explain": "半飽和壓力約135 kPa，對應約30 ms。加速度大小15/0.030=500 m/s²，F=50×500=25000 N。",
-      "context": "汽車的安全系統判斷車身受到撞擊而急遽減速時，裝在方向盤裡的安全氣囊即會充氣彈出，透過內部氣體的緩衝，配合安全帶的作用，來降低駕駛人受到的衝擊力。\n圖9為一款汽車安全氣囊的充氣壓力與充氣時間的關係圖（100 kPa大約為1大氣壓）。在駕駛人撞擊到安全氣囊前，必須要有足夠的時間讓安全氣囊至少充氣達飽和壓力的一半以上，才能藉由緩衝達到保護駕駛人的效果。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M65 30V180H385\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M65.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"65.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">0</text><path d=\"M65.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M105.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"105.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">10</text><path d=\"M105.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M145.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"145.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">20</text><path d=\"M145.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M185.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"185.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">30</text><path d=\"M185.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M225.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"225.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">40</text><path d=\"M225.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M265.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"265.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">50</text><path d=\"M265.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M305.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"305.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">60</text><path d=\"M305.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M345.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"345.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">70</text><path d=\"M345.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M385.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"385.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">80</text><path d=\"M385.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 180.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"184.0\" text-anchor=\"end\" font-size=\"12\">0</text><path d=\"M65 180.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 155.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"159.0\" text-anchor=\"end\" font-size=\"12\">50</text><path d=\"M65 155.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 130.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"134.0\" text-anchor=\"end\" font-size=\"12\">100</text><path d=\"M65 130.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 105.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"109.0\" text-anchor=\"end\" font-size=\"12\">150</text><path d=\"M65 105.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 80.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"84.0\" text-anchor=\"end\" font-size=\"12\">200</text><path d=\"M65 80.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 55.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"59.0\" text-anchor=\"end\" font-size=\"12\">250</text><path d=\"M65 55.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M60 30.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"34.0\" text-anchor=\"end\" font-size=\"12\">300</text><path d=\"M65 30.0H385\" stroke=\"#bac5ca\" stroke-width=\".7\"/><text x=\"225.0\" y=\"216\" text-anchor=\"middle\" font-size=\"12\">充氣時間（ms）</text><text x=\"26\" y=\"105.0\" transform=\"rotate(-90 26 105.0)\" text-anchor=\"middle\">充氣壓力（kPa）</text><path d=\"M65 180 C91 178 104 170 125 158 S165 129 185 111 S226 75 245 65 S276 49 305 46 H385\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"345\" y=\"65\" text-anchor=\"middle\" font-size=\"12\">飽和壓力</text><text x=\"225\" y=\"235\" text-anchor=\"middle\" font-size=\"12\">圖 9</text></svg>",
+      "answer": "D",
+      "explain": "加速度大小=速度變化量/時間=(20−10)/0.10=100 m/s²；F=ma=50×100=5000 N。",
+      "diag": [
+        "可能只使用質量數值，未計入加速度。",
+        "可能把加速度數值當作力；還須乘質量。",
+        "可能未將0.10秒代入加速度公式。",
+        "建議練習先求加速度，再使用F=ma。",
+        "可能將初速度當成全部速度變化量；應使用20−10。"
+      ],
+      "context": "",
+      "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 11,
@@ -297,28 +298,28 @@
       "subject": "地科",
       "skill": "海洋科學",
       "title": "臺灣潮汐",
-      "stem": "下列有關臺灣周邊海域潮汐的敘述，哪些正確？（應選3項）",
+      "type": "multiple",
+      "stem": "關於臺灣周邊海域的潮汐，下列哪些敘述正確？（應選3項）",
       "options": [
-        "西部海岸的潮差由南北兩端向中部增大",
-        "基隆與高雄外海的水深較深，受海底地形的影響，其潮差較其他區域小",
-        "東部海岸因地形開闊又面向太平洋，故潮差較西部大",
-        "滿潮的時間，東部海岸比西部海岸晚約五小時左右",
-        "退潮時，海水由臺灣海峽南北端流出"
+        "臺灣西岸中部的潮差通常較南北兩端大",
+        "海底地形與水深會影響潮差",
+        "臺灣東岸潮差一定比西岸中部大",
+        "臺灣所有海岸的滿潮時間完全相同",
+        "臺灣海峽退潮時海水可向南北兩端流出"
       ],
       "answer": "ABE",
-      "type": "multiple",
+      "explain": "依原卷考點，臺灣海峽潮差受海底地形、海域形狀及潮波傳播影響，西岸中段潮差較大；各地滿潮時間可能不同。",
       "diag": [
-        "臺灣西岸潮差大致向中部增大。",
-        "海底地形與水深影響潮差，基隆、高雄較小。",
-        "東部潮差通常小於西部中段。",
-        "滿潮時間因區域而異，原敘述的東晚西早約五小時不成立。",
-        "臺灣海峽潮流在退潮階段可向南北端流出。"
+        "建議複習臺灣西部沿岸潮差的區域分布。",
+        "建議確認水深與海底地形對潮波傳播的影響。",
+        "可能忽略臺灣海峽地形的影響；東岸潮差通常小於西岸中段。",
+        "可能誤認潮波同時抵達各地；滿潮時間具有地區差異。",
+        "建議複習臺灣海峽退潮時的潮流方向。"
       ],
-      "explain": "臺灣海峽地形及潮波傳播造成西部中段潮差大；不可將東西海岸滿潮差一概而論。",
       "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 12,
@@ -326,28 +327,28 @@
       "subject": "地科",
       "skill": "大氣科學",
       "title": "雲底高度",
-      "stem": "一個未飽和空氣塊在上升過程中，假設不與環境交換熱量，每上升1公里，溫度約降低10℃；露點每上升1公里約降低2℃。假設有五個地點，在高度為0時，其溫度和露點如下表。若各自的空氣塊上升至圖12的高度時，哪些地點較可能開始形成雲層的雲底？（應選2項）",
+      "type": "multiple",
+      "stem": "地面空氣溫度為24°C，露點為16°C。空氣每上升1公里，溫度降低10°C、露點降低2°C。下列哪些敘述正確？（應選2項）",
       "options": [
-        "甲",
-        "乙",
-        "丙",
-        "丁",
-        "戊"
+        "上升時空氣溫度保持不變",
+        "上升1公里後，溫度及露點皆為14°C",
+        "上升時露點每公里降低10°C",
+        "在地面空氣已達飽和",
+        "溫度降至露點時，空氣開始飽和並可能凝結成雲"
       ],
       "answer": "BE",
-      "type": "multiple",
+      "explain": "上升1公里，氣溫24−10=14°C，露點16−2=14°C。氣溫等於露點時達飽和，水氣可能開始凝結。",
       "diag": [
-        "甲所需高度(18−12)/8=0.75 km，圖示0.5 km，尚未飽和。",
-        "乙所需高度(22−14)/8=1 km，圖示1 km，恰好飽和。",
-        "丙雲底為1 km，圖示1.5 km，已超過開始凝結高度。",
-        "丁雲底為1.5 km，圖示2 km，已超過開始凝結高度。",
-        "戊雲底為2.5 km，圖示2.5 km，恰好飽和。"
+        "可能忽略未飽和空氣上升會冷卻。",
+        "建議分別計算氣溫與露點的遞減量。",
+        "可能混淆氣溫與露點遞減率；露點每公里降低2°C。",
+        "可能未比較氣溫與露點；地面24°C高於16°C，尚未飽和。",
+        "建議複習氣溫等於露點與水氣凝結的關係。"
       ],
-      "explain": "令T−10h=Td−2h，故h=(T−Td)/8；題目問開始形成雲底，不是已經有雲。",
       "context": "",
-      "figure": "<div class=\"tablewrap\"><table><thead><tr><th>地點</th><th>甲</th><th>乙</th><th>丙</th><th>丁</th><th>戊</th></tr></thead><tbody><tr><td>溫度（℃）</td><td>18</td><td>22</td><td>26</td><td>30</td><td>34</td></tr><tr><td>露點（℃）</td><td>12</td><td>14</td><td>18</td><td>18</td><td>14</td></tr></tbody></table></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 248\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M58 38V188H228\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M53 188.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"49\" y=\"192.0\" text-anchor=\"end\" font-size=\"12\">0</text><path d=\"M58 188.0H228\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M53 138.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"49\" y=\"142.0\" text-anchor=\"end\" font-size=\"12\">1</text><path d=\"M58 138.0H228\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M53 88.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"49\" y=\"92.0\" text-anchor=\"end\" font-size=\"12\">2</text><path d=\"M58 88.0H228\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M53 38.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"49\" y=\"42.0\" text-anchor=\"end\" font-size=\"12\">3</text><path d=\"M58 38.0H228\" stroke=\"#bac5ca\" stroke-width=\".7\"/><text x=\"143.0\" y=\"224\" text-anchor=\"middle\" font-size=\"12\"></text><text x=\"19\" y=\"113.0\" transform=\"rotate(-90 19 113.0)\" text-anchor=\"middle\">高度（公里）</text><path d=\"M85 188V171.0\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M80 175.0L85 166.0L90 175.0Z\"/><circle cx=\"85\" cy=\"163.0\" r=\"4\"/><text x=\"85\" y=\"151.0\" text-anchor=\"middle\" font-size=\"12\">甲</text><path d=\"M112 188V146\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M107 150L112 141L117 150Z\"/><circle cx=\"112\" cy=\"138\" r=\"4\"/><text x=\"112\" y=\"126\" text-anchor=\"middle\" font-size=\"12\">乙</text><path d=\"M139 188V121.0\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M134 125.0L139 116.0L144 125.0Z\"/><circle cx=\"139\" cy=\"113.0\" r=\"4\"/><text x=\"139\" y=\"101.0\" text-anchor=\"middle\" font-size=\"12\">丙</text><path d=\"M166 188V96\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M161 100L166 91L171 100Z\"/><circle cx=\"166\" cy=\"88\" r=\"4\"/><text x=\"166\" y=\"76\" text-anchor=\"middle\" font-size=\"12\">丁</text><path d=\"M193 188V71.0\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M188 75.0L193 66.0L198 75.0Z\"/><circle cx=\"193\" cy=\"63.0\" r=\"4\"/><text x=\"193\" y=\"51.0\" text-anchor=\"middle\" font-size=\"12\">戊</text><text x=\"143\" y=\"230\" text-anchor=\"middle\" font-size=\"12\">圖 12</text></svg>",
+      "figure": "",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 13,
@@ -355,28 +356,28 @@
       "subject": "生物",
       "skill": "演化與天擇",
       "title": "育種極限",
-      "stem": "與高產肉雞類似的純種賽馬選育計畫顯示，自1949年以前的50～100年間獲得相當的秒數進展（以跑快者為勝），但1950以後則效果不佳（圖16）。下列何者可能是效果不如預期的最合理推測？",
+      "type": "single",
+      "stem": "人類持續挑選跑得快的賽馬繁殖。早期賽馬的速度進步明顯，但經過許多代後進步幅度變小。下列何者最合理？",
       "options": [
-        "賽馬族群大小經歷反覆選育後逐漸變小",
-        "純種族群內適當的基因變異已接近選盡",
-        "賽馬的選育計畫執行不徹底而無效",
-        "跑快的表徵是後天獲得不能被遺傳",
-        "還沒找到有潛力可靠的可轉殖基因"
+        "人擇完全不能改變生物性狀",
+        "族群中可供選拔的有利遺傳變異逐漸減少",
+        "所有賽馬的速度都只受後天訓練影響",
+        "只要選拔就一定會永遠以相同速率進步",
+        "傳統選育一定需要基因改造"
       ],
       "answer": "B",
-      "type": "single",
+      "explain": "人擇依賴族群中原有的遺傳變異。長期選拔後有利等位基因可能趨於固定，使可利用的變異減少，選育進步趨緩。",
       "diag": [
-        "圖16沒有族群大小資料，不能將此視為最合理解釋。",
-        "反覆人擇可使有利等位基因趨固定，可選擇變異逐漸減少。",
-        "前期明顯進步，不能直接推論選育執行不徹底。",
-        "前期已有選育成效，表示至少部分表型具有遺傳基礎。",
-        "傳統選育不以基因轉殖為必要條件。"
+        "可能忽略人擇可透過繁殖選擇改變族群性狀。",
+        "建議複習遺傳變異與人擇成效的關係。",
+        "可能忽略性狀也可能有遺傳基礎。",
+        "可能將早期選育成效線性外推；可供選擇的變異有限。",
+        "可能混淆傳統人工選育與基因工程。"
       ],
-      "explain": "人擇初期可利用族群遺傳變異；反覆選拔後可供選擇的變異減少，成效趨緩。",
-      "context": "媽媽去購物商場買烤全雞，聽老闆說這些雞只需要約40天就達到上市的尺寸。近數十年，高產肉雞育種選拔計畫有著重要的突破，在持續的選拔下，以56日齡雞隻為例，可從1957年的905克/隻提升到2005年時的4202克/隻（如圖14所示）。此外，為降低飼養成本，育種過程也會參考肉雞的飼料轉化率，即肉雞每單位肉重所需的飼料重量（如圖15）。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 375 235\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M64 32V177H344\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M80.47058823529412 177v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"80.47058823529412\" y=\"194\" text-anchor=\"middle\" font-size=\"12\">1850</text><path d=\"M162.8235294117647 177v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"162.8235294117647\" y=\"194\" text-anchor=\"middle\" font-size=\"12\">1900</text><path d=\"M245.1764705882353 177v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"245.1764705882353\" y=\"194\" text-anchor=\"middle\" font-size=\"12\">1950</text><path d=\"M327.52941176470586 177v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"327.52941176470586\" y=\"194\" text-anchor=\"middle\" font-size=\"12\">2000</text><path d=\"M59 177.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"55\" y=\"181.0\" text-anchor=\"end\" font-size=\"12\">190</text><path d=\"M59 144.77777777777777h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"55\" y=\"148.77777777777777\" text-anchor=\"end\" font-size=\"12\">200</text><path d=\"M59 112.55555555555556h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"55\" y=\"116.55555555555556\" text-anchor=\"end\" font-size=\"12\">210</text><path d=\"M59 80.33333333333334h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"55\" y=\"84.33333333333334\" text-anchor=\"end\" font-size=\"12\">220</text><path d=\"M59 48.111111111111114h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"55\" y=\"52.111111111111114\" text-anchor=\"end\" font-size=\"12\">230</text><text x=\"204.0\" y=\"213\" text-anchor=\"middle\" font-size=\"12\">西元（年）</text><text x=\"25\" y=\"104.5\" transform=\"rotate(-90 25 104.5)\" text-anchor=\"middle\">時間（秒）</text><path d=\"M98 55 C130 112 160 121 197 128 S275 142 315 142 Q332 141 335 136\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><circle cx=\"96.9\" cy=\"44.9\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"106.8\" cy=\"73.9\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"120.0\" cy=\"86.8\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"121.6\" cy=\"102.9\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"134.8\" cy=\"112.6\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"149.6\" cy=\"109.3\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"169.4\" cy=\"115.8\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"179.3\" cy=\"119.0\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"199.1\" cy=\"119.0\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"205.6\" cy=\"135.1\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"217.2\" cy=\"135.1\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"230.4\" cy=\"131.9\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"250.1\" cy=\"130.3\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"261.6\" cy=\"138.3\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"274.8\" cy=\"144.8\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"291.3\" cy=\"146.4\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"309.4\" cy=\"151.2\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"317.6\" cy=\"122.2\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><circle cx=\"332.5\" cy=\"146.4\" r=\"2.6\" fill=\"white\" stroke=\"#263e48\"/><text x=\"205\" y=\"230\" text-anchor=\"middle\" font-size=\"12\">圖 16</text></svg>",
-      "prefig": "<figure><img alt=\"圖14：1957、1978、2005年肉雞比較\" src=\"data:image/jpeg;base64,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\"><figcaption>圖 14（原卷照片局部）</figcaption></figure><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M63 30V180H369\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><path d=\"M63.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"63.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1970</text><path d=\"M63.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M105.5 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"105.5\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1975</text><path d=\"M105.5 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M148.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"148.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1980</text><path d=\"M148.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M190.5 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"190.5\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1985</text><path d=\"M190.5 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M233.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"233.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1990</text><path d=\"M233.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M275.5 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"275.5\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">1995</text><path d=\"M275.5 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M318.0 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"318.0\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">2000</text><path d=\"M318.0 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M360.5 180v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"360.5\" y=\"197\" text-anchor=\"middle\" font-size=\"12\">2005</text><path d=\"M360.5 30V180\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 180.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"184.0\" text-anchor=\"end\" font-size=\"12\">1.5</text><path d=\"M63 180.0H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 163.33333333333331h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"167.33333333333331\" text-anchor=\"end\" font-size=\"12\">1.6</text><path d=\"M63 163.33333333333331H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 146.66666666666669h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"150.66666666666669\" text-anchor=\"end\" font-size=\"12\">1.7</text><path d=\"M63 146.66666666666669H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 130.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"134.0\" text-anchor=\"end\" font-size=\"12\">1.8</text><path d=\"M63 130.0H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 113.33333333333334h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"117.33333333333334\" text-anchor=\"end\" font-size=\"12\">1.9</text><path d=\"M63 113.33333333333334H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 96.66666666666666h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"100.66666666666666\" text-anchor=\"end\" font-size=\"12\">2</text><path d=\"M63 96.66666666666666H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 79.99999999999997h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"83.99999999999997\" text-anchor=\"end\" font-size=\"12\">2.1</text><path d=\"M63 79.99999999999997H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 63.3333333333333h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"67.3333333333333\" text-anchor=\"end\" font-size=\"12\">2.2</text><path d=\"M63 63.3333333333333H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 46.666666666666686h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"50.666666666666686\" text-anchor=\"end\" font-size=\"12\">2.3</text><path d=\"M63 46.666666666666686H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><path d=\"M58 30.0h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"54\" y=\"34.0\" text-anchor=\"end\" font-size=\"12\">2.4</text><path d=\"M63 30.0H369\" stroke=\"#bac5ca\" stroke-width=\".7\"/><text x=\"216.0\" y=\"216\" text-anchor=\"middle\" font-size=\"12\">西元（年）</text><text x=\"24\" y=\"105.0\" transform=\"rotate(-90 24 105.0)\" text-anchor=\"middle\">飼料轉化率</text><path d=\"M70 45L360 129\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><circle cx=\"71.5\" cy=\"48.3\" r=\"2.3\"/><circle cx=\"80.0\" cy=\"48.3\" r=\"2.3\"/><circle cx=\"88.5\" cy=\"50.0\" r=\"2.3\"/><circle cx=\"97.0\" cy=\"55.0\" r=\"2.3\"/><circle cx=\"105.5\" cy=\"58.3\" r=\"2.3\"/><circle cx=\"114.0\" cy=\"61.7\" r=\"2.3\"/><circle cx=\"122.5\" cy=\"65.0\" r=\"2.3\"/><circle cx=\"131.0\" cy=\"63.3\" r=\"2.3\"/><circle cx=\"139.5\" cy=\"61.7\" r=\"2.3\"/><circle cx=\"148.0\" cy=\"63.3\" r=\"2.3\"/><circle cx=\"156.5\" cy=\"65.0\" r=\"2.3\"/><circle cx=\"165.0\" cy=\"66.7\" r=\"2.3\"/><circle cx=\"173.5\" cy=\"68.3\" r=\"2.3\"/><circle cx=\"182.0\" cy=\"66.7\" r=\"2.3\"/><circle cx=\"190.5\" cy=\"80.0\" r=\"2.3\"/><circle cx=\"199.0\" cy=\"73.3\" r=\"2.3\"/><circle cx=\"207.5\" cy=\"78.3\" r=\"2.3\"/><circle cx=\"216.0\" cy=\"81.7\" r=\"2.3\"/><circle cx=\"224.5\" cy=\"78.3\" r=\"2.3\"/><circle cx=\"233.0\" cy=\"80.0\" r=\"2.3\"/><circle cx=\"241.5\" cy=\"80.0\" r=\"2.3\"/><circle cx=\"250.0\" cy=\"88.3\" r=\"2.3\"/><circle cx=\"258.5\" cy=\"96.7\" r=\"2.3\"/><circle cx=\"267.0\" cy=\"93.3\" r=\"2.3\"/><circle cx=\"275.5\" cy=\"96.7\" r=\"2.3\"/><circle cx=\"284.0\" cy=\"108.3\" r=\"2.3\"/><circle cx=\"292.5\" cy=\"115.0\" r=\"2.3\"/><circle cx=\"301.0\" cy=\"105.0\" r=\"2.3\"/><circle cx=\"309.5\" cy=\"110.0\" r=\"2.3\"/><circle cx=\"318.0\" cy=\"115.0\" r=\"2.3\"/><circle cx=\"326.5\" cy=\"125.0\" r=\"2.3\"/><circle cx=\"335.0\" cy=\"128.3\" r=\"2.3\"/><circle cx=\"343.5\" cy=\"131.7\" r=\"2.3\"/><circle cx=\"352.0\" cy=\"130.0\" r=\"2.3\"/><circle cx=\"360.5\" cy=\"128.3\" r=\"2.3\"/><circle cx=\"369.0\" cy=\"130.0\" r=\"2.3\"/><text x=\"216\" y=\"235\" text-anchor=\"middle\" font-size=\"12\">圖 15</text></svg>",
-      "difficulty": "中"
+      "context": "",
+      "figure": "",
+      "prefig": "",
+      "difficulty": "易"
     },
     {
       "id": 14,
@@ -384,28 +385,28 @@
       "subject": "物理",
       "skill": "電磁感應",
       "title": "冷次定律",
-      "stem": "考慮磁鐵棒以等速度朝環圈甲移動前進，穿過環圈甲，至完全移離環圈甲的整個過程，下列敘述何者正確？",
+      "type": "single",
+      "stem": "一條磁鐵以N極朝下，正在接近下方固定的閉合線圈。若線圈因電磁感應對磁鐵產生磁力，磁力方向為何？",
       "options": [
-        "迴路產生感應電流，其值隨時間增加而持續增大",
-        "迴路產生感應電流，其值隨時間增加而持續減小",
-        "迴路產生感應電流，其方向恆為順時針方向",
-        "迴路產生感應電流，其方向恆為逆時針方向",
-        "若迴路對移動磁鐵棒施加磁力，則其方向恆向上"
+        "向下，吸引磁鐵接近線圈",
+        "向左",
+        "向右",
+        "一定沒有磁力",
+        "向上，阻礙磁鐵接近線圈"
       ],
       "answer": "E",
-      "type": "single",
+      "explain": "依冷次定律，感應電流所造成的磁場反抗磁通量的改變。N極接近線圈時，線圈靠近磁鐵的一側形成N極，對磁鐵產生向上的排斥力。",
       "diag": [
-        "感應電流取決於磁通量變化率，不會持續增大。",
-        "進入與離開過程磁通量變化率不同，不會持續減小。",
-        "穿入與離開時感應電流方向反轉。",
-        "穿入與離開時感應電流方向反轉。",
-        "冷次定律使磁力阻礙磁鐵相對運動，此題運動向下，阻力向上。"
+        "可能誤認感應磁力會協助磁鐵接近；應阻礙磁通量變化。",
+        "可能混淆磁力與電流方向；此對稱情境主要沿磁鐵運動軸。",
+        "可能混淆磁力與電流方向；此對稱情境主要沿磁鐵運動軸。",
+        "可能忽略閉合線圈中磁通量改變會產生感應電流及磁力。",
+        "建議確認冷次定律與阻礙磁鐵接近的關係。"
       ],
-      "explain": "磁通量先增後減，電流反向；感應磁力阻礙磁鐵向下運動。",
-      "context": "如圖18所示，一金屬導線製成的線圈迴路固定不動，迴路中有一電阻R。迴路左側環圈甲的正上方有一下端為S極的細長磁鐵棒。假設磁鐵棒的磁力線僅穿過環圈甲，且迴路中金屬導線的電阻可忽略。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M145 130 C115 102 44 113 44 139 S115 172 145 148 H225 C249 177 316 163 316 139 S249 105 225 130 H204 l-4 -6 -5 12 -5 -12 -5 12 -4 -6 H145\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"2.1\" /><rect x=\"95\" y=\"17\" width=\"9\" height=\"84\" rx=\"3\" fill=\"white\" stroke=\"#263e48\"/><path d=\"M100 104V209\" stroke=\"#263e48\" stroke-dasharray=\"5 4\"/><path d=\"M96 204l4 8 4 -8Z\"/><text x=\"117\" y=\"24\" text-anchor=\"middle\" font-size=\"12\">N</text><text x=\"117\" y=\"103\" text-anchor=\"middle\" font-size=\"12\">S</text><text x=\"187\" y=\"112\" text-anchor=\"middle\" font-size=\"12\">R</text><text x=\"47\" y=\"175\" text-anchor=\"middle\" font-size=\"12\">甲</text><text x=\"299\" y=\"175\" text-anchor=\"middle\" font-size=\"12\">乙</text><text x=\"180\" y=\"230\" text-anchor=\"middle\" font-size=\"12\">圖 18</text></svg>",
+      "context": "",
+      "figure": "<svg viewBox=\"0 0 300 190\" role=\"img\" aria-label=\"磁鐵N極朝下接近固定線圈\"><rect x=\"128\" y=\"15\" width=\"44\" height=\"45\" fill=\"#e5e7eb\" stroke=\"#334155\"/><rect x=\"128\" y=\"60\" width=\"44\" height=\"45\" fill=\"#dbeafe\" stroke=\"#334155\"/><text x=\"150\" y=\"42\" text-anchor=\"middle\" font-size=\"16\">S</text><text x=\"150\" y=\"88\" text-anchor=\"middle\" font-size=\"16\">N</text><path d=\"M150 112V137 M144 131L150 137L156 131\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"152\" rx=\"79\" ry=\"16\" fill=\"none\" stroke=\"#087e78\" stroke-width=\"3\"/><text x=\"180\" y=\"125\" font-size=\"12\">移動方向</text><text x=\"150\" y=\"184\" text-anchor=\"middle\" font-size=\"13\">固定閉合線圈</text></svg>",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 15,
@@ -413,28 +414,28 @@
       "subject": "物理",
       "skill": "電磁感應",
       "title": "磁通量變化率",
-      "stem": "磁鐵棒以等速度朝環圈甲前進，當磁鐵棒中心與環圈甲中心之距離為d時，迴路的感應電流量值為I。在磁鐵棒速度或迴路性質改變下，而迴路電阻仍為R、磁鐵棒中心與環圈甲中心之距離仍為d時，下列敘述哪些正確？（應選2項）",
+      "type": "multiple",
+      "stem": "同一磁鐵沿相同路徑接近固定閉合線圈，比較磁鐵在同一位置時的感應電流。電路電阻保持不變，下列哪些正確？（應選2項）",
       "options": [
-        "若將環圈甲的面積增大，但磁鐵棒速度不變，則I不會改變",
-        "若將環圈乙的面積增大，但磁鐵棒速度不變，則I不會改變",
-        "若迴路完全不變，但磁鐵棒以較快速度朝環圈甲前進，則I的量值將減小",
-        "若迴路完全不變，但磁鐵棒以較快速度朝環圈甲前進，則I的量值將增大",
-        "若將環圈甲、乙的圈數加倍，但面積不變、且磁鐵棒速度不變，則I不會改變"
+        "磁鐵停止不動時，感應電流一定最大",
+        "磁鐵移動越快，磁通量變化率可能越大",
+        "磁鐵移動越快，感應電流一定越小",
+        "在磁通量隨位置改變的區域，磁鐵移動越快，感應電流量值越大",
+        "磁通量改變的速率與感應電動勢無關"
       ],
       "answer": "BD",
-      "type": "multiple",
+      "explain": "法拉第定律指出感應電動勢的大小與磁通量變化率成正比。在同一路徑、同一位置且電阻不變時，較快的移動可使感應電流較大。",
       "diag": [
-        "改變甲面積可能改變穿過甲的磁通量及其變化率。",
-        "題設磁力線僅穿過甲，乙面積改變不影響磁通量變化率。",
-        "同一位置速度更快使磁通量變化率變大。",
-        "I=感應電動勢大小/R；R固定時，速度提高使I增大。",
-        "圈數加倍使感應電動勢改變，R固定時電流也改變。"
+        "可能把磁場存在等同磁通量變化；靜止時若磁通量不變，無感應電流。",
+        "建議確認移動速度與單位時間磁通量變化的關係。",
+        "可能將感應電流與磁通量變化率的關係顛倒。",
+        "建議複習I=|ε|/R及法拉第定律。",
+        "可能混淆磁通量本身與磁通量變化率；後者決定感應電動勢。"
       ],
-      "explain": "法拉第定律 ε=−N dΦ/dt，I=|ε|/R。依題設乙不受穿過甲的磁力線影響。",
-      "context": "如圖18所示，一金屬導線製成的線圈迴路固定不動，迴路中有一電阻R。迴路左側環圈甲的正上方有一下端為S極的細長磁鐵棒。假設磁鐵棒的磁力線僅穿過環圈甲，且迴路中金屬導線的電阻可忽略。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 240\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><path d=\"M145 130 C115 102 44 113 44 139 S115 172 145 148 H225 C249 177 316 163 316 139 S249 105 225 130 H204 l-4 -6 -5 12 -5 -12 -5 12 -4 -6 H145\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"2.1\" /><rect x=\"95\" y=\"17\" width=\"9\" height=\"84\" rx=\"3\" fill=\"white\" stroke=\"#263e48\"/><path d=\"M100 104V209\" stroke=\"#263e48\" stroke-dasharray=\"5 4\"/><path d=\"M96 204l4 8 4 -8Z\"/><text x=\"117\" y=\"24\" text-anchor=\"middle\" font-size=\"12\">N</text><text x=\"117\" y=\"103\" text-anchor=\"middle\" font-size=\"12\">S</text><text x=\"187\" y=\"112\" text-anchor=\"middle\" font-size=\"12\">R</text><text x=\"47\" y=\"175\" text-anchor=\"middle\" font-size=\"12\">甲</text><text x=\"299\" y=\"175\" text-anchor=\"middle\" font-size=\"12\">乙</text><text x=\"180\" y=\"230\" text-anchor=\"middle\" font-size=\"12\">圖 18</text></svg>",
+      "context": "",
+      "figure": "",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 16,
@@ -442,26 +443,26 @@
       "subject": "化學",
       "skill": "原子結構與化學鍵",
       "title": "路易斯結構",
-      "stem": "表4中的反應物與各種產物的路易斯結構，哪些具有雙鍵的鍵結？（應選2項）",
+      "type": "multiple",
+      "stem": "下列哪些分子的路易斯結構具有雙鍵？（應選2項）",
       "options": [
-        "二氧化碳",
-        "水",
-        "甲醇",
-        "乙烯",
-        "正丙醇"
+        "二氧化碳 CO₂",
+        "水 H₂O",
+        "甲醇 CH₃OH",
+        "乙烯 C₂H₄",
+        "正丙醇 C₃H₇OH"
       ],
       "answer": "AD",
-      "type": "multiple",
+      "explain": "CO₂的結構為O=C=O；乙烯為H₂C=CH₂，兩者具有雙鍵。水及兩種醇均只含單鍵。",
       "diag": [
-        "CO₂為O=C=O，含兩個雙鍵。",
-        "水的O–H為單鍵。",
-        "甲醇CH₃OH只含單鍵。",
-        "乙烯H₂C=CH₂有碳碳雙鍵。",
-        "正丙醇CH₃CH₂CH₂OH只含單鍵。"
+        "建議練習依碳、氧的價電子數畫出CO₂結構。",
+        "可能混淆氧的兩個單鍵與一個雙鍵；H₂O有兩個O–H單鍵。",
+        "可能誤認含氧有機物一定有雙鍵；甲醇只有單鍵。",
+        "建議複習烯類的碳碳雙鍵。",
+        "可能因分子較大而推論有雙鍵；正丙醇只有單鍵。"
       ],
-      "explain": "CO₂與乙烯有雙鍵；水、甲醇及正丙醇均只含單鍵。",
-      "context": "利用電化學催化方法將二氧化碳轉變為具有經濟價值的含碳化合物是永續發展的方法之一，然二氧化碳還原反應會因反應條件與催化劑不同，而生成多種產物，表4列出形成不同產物所需電子數的半反應式。",
-      "figure": "<div class=\"tablewrap\"><p class=\"caption\">表 4</p><table><thead><tr><th>產物</th><th>二氧化碳的還原半反應</th></tr></thead><tbody><tr><td>甲醇</td><td>CO₂(g) + 6H⁺ + 6e⁻ → CH₃OH(l) + H₂O(l)</td></tr><tr><td>乙烯</td><td>2CO₂(g) + 12H⁺ + 12e⁻ → C₂H₄(g) + 4H₂O(l)</td></tr><tr><td>正丙醇</td><td>3CO₂(g) + 18H⁺ + 18e⁻ → C₃H₇OH(l) + 5H₂O(l)</td></tr></tbody></table></div>",
+      "context": "",
+      "figure": "",
       "prefig": "",
       "difficulty": "易"
     },
@@ -471,28 +472,28 @@
       "subject": "化學",
       "skill": "物質性質與分離",
       "title": "二氧化碳電化學轉換",
-      "stem": "下列對於表4中相關的敘述，哪些正確？（應選3項）",
+      "type": "multiple",
+      "stem": "利用電化學反應將CO₂轉成甲醇、乙烯或正丙醇。依表格與物質性質，下列哪些正確？（應選3項）",
       "options": [
-        "生成每莫耳甲醇、乙烯與正丙醇產物分別所需質子的莫耳數比為1:2:3",
-        "混有二氧化碳的乙烯氣體產物，可以利用通過氫氧化鈉水溶液達成乙烯的分離",
-        "生成正丙醇產物不溶於水，會在反應容器內分層",
-        "還原每莫耳二氧化碳分別生成甲醇、乙烯與正丙醇所需消耗的電子莫耳數不同",
-        "常溫常壓下，甲醇與正丙醇皆具有揮發性，是易燃性的有機物質"
+        "生成1 mol乙烯所需電子數為12 mol",
+        "可用NaOH水溶液吸收乙烯中混有的CO₂",
+        "正丙醇完全不溶於水",
+        "每消耗1 mol CO₂時，生成三種產物所需的電子莫耳數不同",
+        "甲醇與正丙醇都是可燃的有機物"
       ],
       "answer": "ABE",
-      "type": "multiple",
+      "explain": "乙烯每莫耳產物需12 mol電子；三種反應每消耗1 mol CO₂都需6 mol電子。NaOH可吸收CO₂，正丙醇可與水互溶，兩醇皆可燃。",
       "diag": [
-        "每莫耳產物需H⁺為6、12、18 mol，比例1:2:3。",
-        "CO₂能與NaOH反應，乙烯一般不反應，可藉此分離。",
-        "正丙醇含羥基且碳鏈較短，可與水互溶。",
-        "分別用6/1、12/2、18/3計算，每莫耳CO₂均需6 mol電子。",
-        "兩醇皆可揮發並可燃。"
+        "建議練習直接讀出每莫耳產物所需的電子量。",
+        "建議複習CO₂與鹼反應、乙烯在一般條件下不與NaOH水溶液反應的差異。",
+        "可能忽略短鏈醇的羥基可與水形成氫鍵；正丙醇與水互溶。",
+        "可能混淆每莫耳產物與每莫耳CO₂；須以電子量除以CO₂量。",
+        "建議複習甲醇及正丙醇的基本物質性質。"
       ],
-      "explain": "先區分每莫耳產物與每莫耳CO₂；另以酸性氧化物反應性、醇類氫鍵與溶解性判斷。",
-      "context": "利用電化學催化方法將二氧化碳轉變為具有經濟價值的含碳化合物是永續發展的方法之一，然二氧化碳還原反應會因反應條件與催化劑不同，而生成多種產物，表4列出形成不同產物所需電子數的半反應式。",
-      "figure": "<div class=\"tablewrap\"><p class=\"caption\">表 4</p><table><thead><tr><th>產物</th><th>二氧化碳的還原半反應</th></tr></thead><tbody><tr><td>甲醇</td><td>CO₂(g) + 6H⁺ + 6e⁻ → CH₃OH(l) + H₂O(l)</td></tr><tr><td>乙烯</td><td>2CO₂(g) + 12H⁺ + 12e⁻ → C₂H₄(g) + 4H₂O(l)</td></tr><tr><td>正丙醇</td><td>3CO₂(g) + 18H⁺ + 18e⁻ → C₃H₇OH(l) + 5H₂O(l)</td></tr></tbody></table></div>",
+      "context": "以下保留原卷電化學半反應中的化學計量資訊，數值均以生成1 mol產物為基準。",
+      "figure": "<div class=\"tablewrap\"><table><thead><tr><th>產物</th><th>消耗CO₂（mol）</th><th>消耗電子（mol）</th></tr></thead><tbody><tr><td>甲醇</td><td>1</td><td>6</td></tr><tr><td>乙烯</td><td>2</td><td>12</td></tr><tr><td>正丙醇</td><td>3</td><td>18</td></tr></tbody></table></div>",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 18,
@@ -500,28 +501,28 @@
       "subject": "地科",
       "skill": "地球歷史與圖表",
       "title": "大氣氧氣演化",
-      "stem": "下列觀察或推論哪些正確？（應選3項）",
+      "type": "multiple",
+      "stem": "依據題文與大氣氧氣變化示意圖，下列哪些敘述正確？（應選3項）",
       "options": [
-        "縞狀鐵礦大部分出現在24億年前的地層中",
-        "亞鐵離子源自岩漿，因此縞狀鐵礦屬於火成岩類",
-        "今日海水中的亞鐵離子濃度較25億年前為低",
-        "大氣中的氧氣含量呈現線性增高",
-        "細菌可存活在極低氧的環境中"
+        "大氣氧氣含量在地球早期較低",
+        "縞狀鐵礦因有鐵元素，所以一定屬於火成岩",
+        "氧氣增加可能使海水中Fe²⁺氧化並沉澱",
+        "大氣氧氣含量自古至今以固定速率增加",
+        "部分細菌可以在低氧環境存活"
       ],
       "answer": "ACE",
-      "type": "multiple",
+      "explain": "氧氣演化曾有長時間低值及快速增加的時期，不是線性上升。氧氣可促使Fe²⁺氧化生成氧化鐵沉澱，縞狀鐵礦屬沉積形成；早期細菌可在低氧環境存在。",
       "diag": [
-        "圖20顯示鐵礦主要形成於距今約24億年前及更早的時期。",
-        "岩石分類依形成過程，氧化鐵與矽質沉積屬沉積作用。",
-        "氧氣增多使Fe²⁺氧化沉澱，海水中Fe²⁺減少。",
-        "氧氣含量有長期平台與快速變化，且縱軸為對數尺度。",
-        "圖中細菌在極低氧年代已存在。"
+        "建議確認早期地球的大氣氧氣含量較低。",
+        "可能依成分而非形成過程分類岩石；縞狀鐵礦由沉積形成。",
+        "建議複習Fe²⁺的氧化與氧化鐵沉澱。",
+        "可能混淆整體上升趨勢與線性增加；圖中有平台與快速變化。",
+        "建議確認部分微生物不需要高濃度氧氣即可存活。"
       ],
-      "explain": "縞狀鐵礦由沉積作用形成；氧氣增加使亞鐵離子氧化沉澱。讀取對數刻度及時間方向，不能誤判為線性增加。",
-      "context": "在寒武紀以前的地層中，可找到由氧化鐵與二氧化矽細粒反覆堆疊形成的「縞狀（帶狀）鐵礦床」，是重要的鐵礦來源。約24億年前的地層中，更普遍地出露厚層的縞狀鐵礦床。縞狀鐵礦床形成原因的假設模型，是由亞鐵離子（Fe²⁺）與氧氣作用生成氧化鐵（Fe₂O₃及Fe₃O₄）沉澱所致。而Fe²⁺是由海底岩漿噴發所形成，氧則是由藍綠菌行光合作用所產生。\n圖20彙整了一些地球歷史事件，包括化石紀錄、縞狀鐵礦形成時段與相對含量，以及大氣中氧氣含量相對於現今濃度的變化。",
-      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 530 345\" role=\"img\" font-family=\"sans-serif\" font-size=\"12\" fill=\"#263e48\"><defs><pattern id=\"hatch\" width=\"4\" height=\"4\" patternUnits=\"userSpaceOnUse\"><path d=\"M0 0L4 4\" stroke=\"#777\" stroke-width=\".8\"/></pattern></defs><path d=\"M64 100V264H455 M455 100V264\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"108\" text-anchor=\"end\" font-size=\"12\">1.0</text><path d=\"M59 104h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"134\" text-anchor=\"end\" font-size=\"12\">10⁻¹</text><path d=\"M59 130h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"160\" text-anchor=\"end\" font-size=\"12\">10⁻²</text><path d=\"M59 156h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"186\" text-anchor=\"end\" font-size=\"12\">10⁻³</text><path d=\"M59 182h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"212\" text-anchor=\"end\" font-size=\"12\">10⁻⁴</text><path d=\"M59 208h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"238\" text-anchor=\"end\" font-size=\"12\">10⁻⁵</text><path d=\"M59 234h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"56\" y=\"264\" text-anchor=\"end\" font-size=\"12\">10⁻⁶</text><path d=\"M59 260h5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"64.0\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">0.0</text><path d=\"M64.0 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"119.86\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">0.5</text><path d=\"M119.86 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"175.72\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">1.0</text><path d=\"M175.72 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"231.57999999999998\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">1.5</text><path d=\"M231.57999999999998 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"287.44\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">2.0</text><path d=\"M287.44 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"343.3\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">2.5</text><path d=\"M343.3 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"399.15999999999997\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">3.0</text><path d=\"M399.15999999999997 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"455.02\" y=\"285\" text-anchor=\"middle\" font-size=\"12\">3.5</text><path d=\"M455.02 264v5\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><rect x=\"126.02857142857141\" y=\"244.8\" width=\"10\" height=\"19.2\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"131.6142857142857\" y=\"227.2\" width=\"10\" height=\"36.800000000000004\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"139.4342857142857\" y=\"136.0\" width=\"10\" height=\"128.0\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"271.25714285714287\" y=\"136.0\" width=\"10\" height=\"128.0\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"332.70000000000005\" y=\"104\" width=\"10\" height=\"160\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"343.87142857142857\" y=\"228.8\" width=\"10\" height=\"35.2\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"355.04285714285714\" y=\"230.4\" width=\"10\" height=\"33.6\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"366.2142857142857\" y=\"144.0\" width=\"10\" height=\"120.0\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"378.5028571428571\" y=\"241.6\" width=\"10\" height=\"22.400000000000002\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"389.6742857142857\" y=\"241.6\" width=\"10\" height=\"22.400000000000002\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"399.7285714285714\" y=\"225.6\" width=\"10\" height=\"38.4\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"410.90000000000003\" y=\"256.0\" width=\"10\" height=\"8.0\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"427.65714285714284\" y=\"251.2\" width=\"10\" height=\"12.8\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><rect x=\"438.8285714285714\" y=\"254.4\" width=\"10\" height=\"9.6\" fill=\"url(#hatch)\" stroke=\"#555\" stroke-width=\".6\"/><path d=\"M64 104 L82 100 L122 107 Q130 108 135 120 T145 145 H266 Q303 145 316 163 Q321 167 320 229 T341 255 L455 260\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"4\" /><text x=\"207\" y=\"131\" text-anchor=\"middle\" font-size=\"12\">氧氣</text><text x=\"388\" y=\"91\" text-anchor=\"middle\" font-size=\"12\">縞狀鐵礦</text><path d=\"M369 94L342 111\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"1.6\" /><text x=\"467\" y=\"108\" text-anchor=\"start\" font-size=\"12\">1.0</text><text x=\"467\" y=\"188\" text-anchor=\"start\" font-size=\"12\">0.5</text><text x=\"467\" y=\"266\" text-anchor=\"start\" font-size=\"12\">0.0</text><text x=\"13\" y=\"183\" transform=\"rotate(-90 13 183)\" text-anchor=\"middle\">氧氣相對含量</text><text x=\"505\" y=\"183\" transform=\"rotate(-90 505 183)\" text-anchor=\"middle\">縞狀鐵礦相對含量</text><text x=\"54\" y=\"26\" text-anchor=\"end\" font-size=\"12\">動物</text><path d=\"M64 22H128\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"2.4\" /><path d=\"M64 22l10 -5v10Z\"/><text x=\"54\" y=\"51\" text-anchor=\"end\" font-size=\"12\">真核生物</text><path d=\"M64 47H271\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"2.4\" /><path d=\"M64 47l10 -5v10Z\"/><text x=\"54\" y=\"76\" text-anchor=\"end\" font-size=\"12\">細菌</text><path d=\"M64 72H455\" fill=\"none\" stroke=\"#263e48\" stroke-width=\"2.4\" /><path d=\"M64 72l10 -5v10Z\"/><text x=\"260\" y=\"310\" text-anchor=\"middle\" font-size=\"12\">距今時間（十億年前）</text><text x=\"260\" y=\"337\" text-anchor=\"middle\" font-size=\"12\">圖 20</text></svg>",
+      "context": "早期地球已有能在低氧環境生存的細菌，後來光合作用產生氧氣。氧氣與海水中的Fe²⁺反應形成氧化鐵沉澱，與二氧化矽堆疊可形成縞狀鐵礦。下圖為定性改編，未使用原卷精確數值。",
+      "figure": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"大氣氧氣含量隨時間變化定性示意\"><path d=\"M55 15V145H320\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><path d=\"M55 135H110Q122 135 130 99H225Q240 99 250 42H312\" fill=\"none\" stroke=\"#087e78\" stroke-width=\"3\"/><text x=\"43\" y=\"24\" text-anchor=\"end\" font-size=\"12\">高</text><text x=\"43\" y=\"141\" text-anchor=\"end\" font-size=\"12\">低</text><text x=\"16\" y=\"80\" transform=\"rotate(-90 16 80)\" text-anchor=\"middle\" font-size=\"12\">氧氣含量</text><text x=\"55\" y=\"162\" font-size=\"12\">早期</text><text x=\"312\" y=\"162\" text-anchor=\"end\" font-size=\"12\">現今</text><text x=\"185\" y=\"182\" text-anchor=\"middle\" font-size=\"12\">時間演進（未依比例）</text></svg>",
       "prefig": "",
-      "difficulty": "難"
+      "difficulty": "易"
     },
     {
       "id": 19,
@@ -529,28 +530,28 @@
       "subject": "地科",
       "skill": "天文與電磁波",
       "title": "大氣窗口",
-      "stem": "上述的重大成果也常獲得諾貝爾（物理）獎的肯定。回顧20世紀的諾貝爾獎中，因為天文觀測而獲獎者皆來自無線電波的觀測。我們如何解讀這個現象？（應選2項）",
+      "type": "multiple",
+      "stem": "科學家要從地面觀測太空中的電磁波。下列哪些敘述正確？（應選2項）",
       "options": [
-        "科學家一開始沒有預期到天文現象上有產生其他電磁波的可能性",
-        "天文現象上產生的高能量電磁波無法傳遞這麼遠的距離而到達地球",
-        "除了可見光之外，無線電波也可以幾乎不受阻礙的穿過大氣層",
-        "從太空中觀測，要等到20世紀中期以後進入太空時代才有可能",
-        "因為當時尚未有手機、基地台等干擾，透過無線電波可以得到較好的觀測成果"
+        "所有電磁波都能毫無阻礙穿過大氣",
+        "X光無法在真空中傳播",
+        "可見光及部分無線電波可穿透大氣到達地面",
+        "容易被大氣吸收的波段，可利用太空望遠鏡觀測",
+        "沒有手機干擾時，所有波段都能在地面觀測"
       ],
       "answer": "CD",
-      "type": "multiple",
+      "explain": "地球大氣對可見光及部分無線電波較透明；X光等波段常被大氣吸收，因此可使用高空或太空觀測設備。",
       "diag": [
-        "觀測技術限制不等於科學家未預期其他波段。",
-        "高能電磁波可傳至地球附近，但大氣吸收限制地面觀測。",
-        "可見光與部分無線電波是重要大氣窗口。",
-        "太空觀測需等太空科技發展成熟。",
-        "人造電波干擾並非此歷史現象的主要科學解釋。"
+        "可能忽略大氣對不同波段的吸收差異。",
+        "可能混淆真空傳播與大氣吸收；X光可在真空中傳播。",
+        "建議複習大氣窗口與地面天文觀測的關係。",
+        "建議確認太空觀測可避開大氣吸收限制。",
+        "可能將人造干擾與大氣吸收混淆；沒有手機也不能消除大氣吸收。"
       ],
-      "explain": "大氣對可見光與部分無線電波較透明，其他波段常需高空或太空儀器；依原題20世紀情境判斷。",
-      "context": "做為實證科學之一，天文學的發展仰賴大量的觀測結果。近百年以來，天文觀測的手段也早就由可見光延伸到電磁波的其他波段，甚至是電磁波以外的觀測手段。這些突破性的觀測成果，更讓科學家們發現宇宙當中前人所未知的領域。",
+      "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     },
     {
       "id": 20,
@@ -558,31 +559,31 @@
       "subject": "地科",
       "skill": "天文與電磁波",
       "title": "望遠鏡集光",
-      "stem": "科學家們建造各式各樣的望遠鏡來收集電磁波訊號。新一代地面望遠鏡的口徑都愈來愈大，原因為何？",
+      "type": "single",
+      "stem": "兩座天文望遠鏡的其他條件相同，但甲的口徑比乙大。甲最直接的優點為何？",
       "options": [
-        "電磁波所行走的路徑會隨著宇宙膨脹而增加，所以需要大口徑望遠鏡",
-        "口徑愈大，受到大氣擾動的影響愈小，可以看得愈清晰",
-        "口徑愈大，可以收集到的訊號愈多，可以看到星等數值更大的天體",
-        "隨著經濟發展，建造大口徑望遠鏡有助於提升國防產業的技術",
-        "遙遠的天體會隨著宇宙膨脹而變大，所以需要大口徑望遠鏡"
+        "使天體本身發出更多光",
+        "完全消除地球大氣擾動",
+        "能收集較多光線，觀測較暗的天體",
+        "使遙遠天體與地球的距離縮短",
+        "使光在真空中的速度變快"
       ],
       "answer": "C",
-      "type": "single",
+      "explain": "口徑越大，集光面積越大，可收集更多光子，因而有助於觀測較暗的天體（星等數值較大）。",
       "diag": [
-        "大口徑的直接效益是集光面積增加，非補償宇宙膨脹路徑。",
-        "大口徑不會自動減少大氣擾動，須用其他技術改善。",
-        "集光面積與口徑平方成正比，可觀測更暗（星等數值更大）天體。",
-        "國防技術不是天文望遠鏡加大口徑的直接科學目的。",
-        "受引力束縛天體不會因宇宙膨脹而普遍變大。"
+        "可能混淆望遠鏡收光與天體本身的發光能力。",
+        "可能誤認大口徑能消除大氣擾動；仍須其他技術改善。",
+        "建議複習口徑、集光面積及星等的關係。",
+        "可能混淆觀測效果與天體的實際距離。",
+        "可能誤認望遠鏡會改變真空光速；其作用是收集光線。"
       ],
-      "explain": "口徑D增大，集光面積πD²/4增大，能收集微弱訊號；星等數值越大代表越暗。",
-      "context": "做為實證科學之一，天文學的發展仰賴大量的觀測結果。近百年以來，天文觀測的手段也早就由可見光延伸到電磁波的其他波段，甚至是電磁波以外的觀測手段。這些突破性的觀測成果，更讓科學家們發現宇宙當中前人所未知的領域。",
+      "context": "",
       "figure": "",
       "prefig": "",
-      "difficulty": "中"
+      "difficulty": "易"
     }
   ],
-  "title": "116 學測自然科綜合診斷測驗",
-  "subtitle": "113學測原題｜物理・化學・生物・地科各5題｜每題5分｜滿分100分",
-  "sourceNote": "圖形依原卷重繪，無原始數列者為原圖估讀描繪。得分率為教學診斷，不是正式學測級分。"
+  "title": "116 學測自然科基礎診斷測驗",
+  "subtitle": "113學測考點改編｜物理・化學・生物・地科各5題｜每題5分｜滿分100分",
+  "sourceNote": "依113學測自然科考點重新編寫，並非原題；改編示意數據及圖形已於題內標示。得分率為教學診斷，不是正式學測級分。"
 }
